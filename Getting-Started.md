@@ -5,7 +5,7 @@
 在 Windows 上使用支持 `net10.0-windows` 的 SDK。在自己的 WPF 解决方案中添加对 `WPF-UI/WPF-UI.csproj` 的项目引用，或引用生成的 `WPF-UI.dll`。然后在使用控件的窗口或用户控件根元素加入命名空间。
 
 ```xml
-xmlns:controls="clr-namespace:WpfControls.Controls;assembly=WPF-UI"
+xmlns:UI="clr-namespace:WpfControls.Controls;assembly=WPF-UI"
 ```
 
 各控件页面中的 XAML 片段都使用此前缀。绑定示例假定窗口或页面的 `DataContext` 已设置为对应的 ViewModel。

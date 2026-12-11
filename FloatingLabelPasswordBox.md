@@ -8,10 +8,10 @@
 
 ## XAML 用法
 
-先按 [快速开始](https://github.com/885056928/WPF-UI/wiki/Getting-Started) 声明 `controls` 命名空间。
+先按 [快速开始](https://github.com/885056928/WPF-UI/wiki/Getting-Started) 声明 `UI` 命名空间前缀。
 
 ```xml
-<controls:FloatingLabelPasswordBox x:Name="PasswordField"
+<UI:FloatingLabelPasswordBox x:Name="PasswordField"
                                    Label="密码"
                                    PasswordChanged="OnPasswordChanged" />
 ```

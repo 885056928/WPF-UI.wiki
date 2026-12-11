@@ -8,10 +8,10 @@
 
 ## XAML 用法
 
-先按 [快速开始](https://github.com/885056928/WPF-UI/wiki/Getting-Started) 声明 `controls` 命名空间。
+先按 [快速开始](https://github.com/885056928/WPF-UI/wiki/Getting-Started) 声明 `UI` 命名空间前缀。
 
 ```xml
-<controls:AnimatedCheckBox Content="启用通知"
+<UI:AnimatedCheckBox Content="启用通知"
                            IsChecked="{Binding NotificationsEnabled}" />
 ```
 

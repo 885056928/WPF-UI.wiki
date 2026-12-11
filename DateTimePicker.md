@@ -8,10 +8,10 @@
 
 ## XAML 用法
 
-先按 [快速开始](https://github.com/885056928/WPF-UI/wiki/Getting-Started) 声明 `controls` 命名空间。
+先按 [快速开始](https://github.com/885056928/WPF-UI/wiki/Getting-Started) 声明 `UI` 命名空间前缀。
 
 ```xml
-<controls:DateTimePicker SelectedDateTime="{Binding AppointmentTime}" />
+<UI:DateTimePicker SelectedDateTime="{Binding AppointmentTime}" />
 ```
 
 ## 属性与交互

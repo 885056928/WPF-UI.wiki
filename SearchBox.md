@@ -8,10 +8,10 @@
 
 ## XAML 用法
 
-先按 [快速开始](https://github.com/885056928/WPF-UI/wiki/Getting-Started) 声明 `controls` 命名空间。
+先按 [快速开始](https://github.com/885056928/WPF-UI/wiki/Getting-Started) 声明 `UI` 命名空间前缀。
 
 ```xml
-<controls:SearchBox Label="搜索城市"
+<UI:SearchBox Label="搜索城市"
                     Text="{Binding Query, UpdateSourceTrigger=PropertyChanged}"
                     SuggestionsSource="{Binding Cities}" />
 ```
