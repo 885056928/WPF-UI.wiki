@@ -16,5 +16,6 @@ WPF-UI 面向 Windows 上的 `.NET 10` WPF 项目。每篇指南包含控件画�
 | [波纹按钮](https://github.com/885056928/WPF-UI/wiki/RippleButton) | `RippleButton` | 按钮控件 |
 | [勾选框](https://github.com/885056928/WPF-UI/wiki/AnimatedCheckBox) | `AnimatedCheckBox` | 按钮控件 |
 | [数字滚动标签](https://github.com/885056928/WPF-UI/wiki/RollingNumberLabel) | `RollingNumberLabel` | 数字滚动标签 |
+| [仪表盘](https://github.com/885056928/WPF-UI/wiki/Gauge) | `Gauge` | 仪表盘 |
 
 [源代码](https://github.com/885056928/WPF-UI) · [Demo 入口](https://github.com/885056928/WPF-UI/tree/main/WPF-UI.Demo)

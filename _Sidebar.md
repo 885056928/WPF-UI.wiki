@@ -13,3 +13,4 @@
 - [波纹按钮](https://github.com/885056928/WPF-UI/wiki/RippleButton)
 - [勾选框](https://github.com/885056928/WPF-UI/wiki/AnimatedCheckBox)
 - [数字滚动标签](https://github.com/885056928/WPF-UI/wiki/RollingNumberLabel)
+- [仪表盘](https://github.com/885056928/WPF-UI/wiki/Gauge)
